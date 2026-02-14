@@ -1,0 +1,14 @@
+C:\Users\НР\Desktop\lesson-7hometask\bin\Debug\net10.0\lesson-7hometask.exe
+C:\Users\НР\Desktop\lesson-7hometask\bin\Debug\net10.0\lesson-7hometask.deps.json
+C:\Users\НР\Desktop\lesson-7hometask\bin\Debug\net10.0\lesson-7hometask.runtimeconfig.json
+C:\Users\НР\Desktop\lesson-7hometask\bin\Debug\net10.0\lesson-7hometask.dll
+C:\Users\НР\Desktop\lesson-7hometask\bin\Debug\net10.0\lesson-7hometask.pdb
+C:\Users\НР\Desktop\lesson-7hometask\obj\Debug\net10.0\lesson-7hometask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\НР\Desktop\lesson-7hometask\obj\Debug\net10.0\lesson-7hometask.AssemblyInfoInputs.cache
+C:\Users\НР\Desktop\lesson-7hometask\obj\Debug\net10.0\lesson-7hometask.AssemblyInfo.cs
+C:\Users\НР\Desktop\lesson-7hometask\obj\Debug\net10.0\lesson-7hometask.csproj.CoreCompileInputs.cache
+C:\Users\НР\Desktop\lesson-7hometask\obj\Debug\net10.0\lesson-7hometask.dll
+C:\Users\НР\Desktop\lesson-7hometask\obj\Debug\net10.0\refint\lesson-7hometask.dll
+C:\Users\НР\Desktop\lesson-7hometask\obj\Debug\net10.0\lesson-7hometask.pdb
+C:\Users\НР\Desktop\lesson-7hometask\obj\Debug\net10.0\lesson-7hometask.genruntimeconfig.cache
+C:\Users\НР\Desktop\lesson-7hometask\obj\Debug\net10.0\ref\lesson-7hometask.dll
